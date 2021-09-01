@@ -67,7 +67,7 @@ task:
 
 ### Remote WebDriver
  - Use selenium hub and selenium chromedriver in docker container
- - Use the url of the hub in the driverAddress your [test yaml](https://github.com/mykaarma/daksha/wiki/Writing-Your-First-Test-Case-with-Daksha)
+ - Use the url of the hub in the driverAddress in your [test yaml](https://github.com/mykaarma/daksha/wiki/Writing-Your-First-Test-Case-with-Daksha)
 ## Environment Variables
 You can configure the application in a lot of ways by setting the following environment variables:
 * **STORAGE_PATH**
