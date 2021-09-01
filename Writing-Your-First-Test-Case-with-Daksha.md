@@ -11,7 +11,7 @@ config:
   env: remote
   browser: chrome
   #driverAddress: /Users/IdeaProjects/qa-automation/ui_automation_engine/drivers/chromedriver
-  driverAddress: http://192.168.21.185:4444/wd/hub
+  driverAddress: http://{ip}:{port}/driver
 name:TestQA
 task:
   - launch_browser
