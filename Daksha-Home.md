@@ -6,6 +6,18 @@ Daksha is a django framework based dynamic test case execution API.You can write
 * [Writing Test Case](daksha_know-how/CreateTest.md)
 
 ## Quickstart
+ 1. Clone this repo into your local.
+ * Open terminal and go to the daksha directory
+ * Run 
+ ```  
+ pip install virtualenv
+ virtualenv daksha
+ virtualenv daksha
+ source daksha/bin/activate
+ pip install -r requirements.txt
+ python manage.py runserver
+```
+ * Create a new yaml file and copy the below content in it
 
 ## Building and Running
 
