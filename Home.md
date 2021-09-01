@@ -6,7 +6,7 @@ Daksha is a django framework based dynamic test case execution API.You can write
 * [Writing Test Case](https://github.com/mykaarma/daksha/wiki/Writing-Your-First-Test-Case-with-Daksha)
 
 ## Quickstart
- 1. Clone this repo into your local.
+ * Clone this repo into your local.
  * Open terminal and go to the daksha directory
  * Run 
  ```  
@@ -18,6 +18,35 @@ Daksha is a django framework based dynamic test case execution API.You can write
  python manage.py runserver
 ```
  * Create a new yaml file and copy the below content in it
+```
+config:
+  env: local
+  browser: chrome
+  driverAddress: Enter here
+name:TestQA
+task:
+  - launch_browser
+  - open_url:
+      url: https://app.mykaarma.com
+  - fill_data:
+      xpath: //*[@id='firstPhaseInputs']//input[@placeholder='Username'] 
+      value: '{{ username }}'
+  - click_button:
+      xpath: //*[@id='bSignIn']
+  - fill_data:
+      xpath: //*[@id='password']
+      value: '{{ password }}'
+  - click_button:
+      xpath: //*[@id='bchromedriverSignIn']
+  - validate_ui_element:
+      mode: equals
+      xpath: //div[@class='headertoprightDealerName']
+      value: myKaarma
+  - click_button:
+      xpath: //*[text()='Sign Out']
+
+  - quit_browser 
+```
 
 ## Building and Running
 
