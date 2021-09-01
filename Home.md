@@ -17,7 +17,7 @@ Daksha is a django framework based dynamic test case execution API.You can write
  pip install -r requirements.txt
  python manage.py runserver
 ```
- * Create a new yaml file and copy the below content in it
+ * Create a new yaml file and copy the below content in it.Edit it to enter the [location of chromedriver in your local](https://github.com/mykaarma/daksha/wiki#local-webdriver) in driverAdress field.
 ```
 config:
   env: local
