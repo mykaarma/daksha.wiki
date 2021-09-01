@@ -23,12 +23,12 @@ config:
   env: local
   browser: chrome
   driverAddress: Enter here
-name:TestQA
+name:OpenGoogle
 task:
   - launch_browser
   - open_url:
       url: https://www.google.com
-  - quit_browser 
+  - quit_browser
 ```
 
 ## Building and Running
