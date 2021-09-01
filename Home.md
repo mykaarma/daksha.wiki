@@ -6,17 +6,20 @@ Daksha is a django framework based dynamic test case execution API.You can write
 * [Writing Test Case](https://github.com/mykaarma/daksha/wiki/Writing-Your-First-Test-Case-with-Daksha)
 
 ## Quickstart
- * Clone this repo into your local.
+ * Clone this repo into your local machine.
  * Open terminal and go to the daksha directory
  * Run the following commands to set up a virtual environment on mac/linux
  ```  
  pip install virtualenv
  virtualenv daksha
  source daksha/bin/activate
+```
+For windows you can follow the instructions [here](https://www.liquidweb.com/kb/how-to-setup-a-python-virtual-environment-on-windows-10)
+ * Install the requirements.txt and run daksha.Run the following commands 
+``` 
  pip install -r requirements.txt
  python manage.py runserver
 ```
-For windows you can follow the instructions [here](https://www.liquidweb.com/kb/how-to-setup-a-python-virtual-environment-on-windows-10)
  * Create a new yaml file and copy the below content in it.Edit it to enter the [location of chromedriver in your local](https://github.com/mykaarma/daksha/wiki#local-webdriver) in driverAdress field.
 ```
 config:
