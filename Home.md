@@ -37,7 +37,7 @@ task:
     --data-raw '{
        "email": "youremail@gmail.com",
        "fileLocation": "local",
-       "file": "your test yaml location"
+       "file": "/Users/abcd/Desktop/daksha/examples/test.yml"
 
                 }'
 ```
