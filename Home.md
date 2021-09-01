@@ -12,7 +12,6 @@ Daksha is a django framework based dynamic test case execution API.You can write
  ```  
  pip install virtualenv
  virtualenv daksha
- virtualenv daksha
  source daksha/bin/activate
  pip install -r requirements.txt
  python manage.py runserver
