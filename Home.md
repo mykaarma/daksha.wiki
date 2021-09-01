@@ -49,7 +49,7 @@ task:
   - Run `python manage.py runserver` to start the project
 ## Local webdriver
 
-  - Download the latest version of chromedriver from [here](https://chromedriver.chromium.org)
+  - Download the latest version of chromedriver from [here](https://chromedriver.chromium.org) and unzip it.
   - Use the location of installation in your [test yaml](daksha_know-how/CreateTest.md)
 
 ## Environment Variables
