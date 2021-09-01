@@ -21,6 +21,10 @@ Daksha is a django framework based dynamic test case execution API.You can write
   - Install all requirements using pip install -r requirements.txt
   - Create any env variables needed
   - Run `python manage.py runserver` to start the project
+## Local webdriver
+
+  - Download the latest version of chromedriver from [here](https://chromedriver.chromium.org)
+  - Use the location of installation in your [test yaml](daksha_know-how/CreateTest.md)
 
 ## #Environment Variables
 You can configure the application in a lot of ways by setting the following environment variables:
