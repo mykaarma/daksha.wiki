@@ -26,7 +26,7 @@ config:
   env: local
   browser: chrome
   driverAddress: Enter here
-name:OpenGoogle
+name: OpenGoogle
 task:
   - launch_browser
   - open_url:
