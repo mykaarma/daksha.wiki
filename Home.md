@@ -120,6 +120,10 @@ You can configure the application in a lot of ways by setting the following envi
 * **ALLOWED_HOSTS**
   * Provide a comma separated list of hosts which you'd like to be added to ALLOWED_HOSTS.
 
+* **ALERT_URL**
+   * This is the alert webhook url which will be used to send alerts in gchat/slack.
+   * If not set, we'll skip sending the alert.
+
 ## Get in Touch
 
 * Open an issue at: https://github.com/mykaarma/daksha/issues
