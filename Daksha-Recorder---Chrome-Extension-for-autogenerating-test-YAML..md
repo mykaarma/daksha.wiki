@@ -1,5 +1,3 @@
-Daksha Recorder
-===============================================
 
 ## Introduction
  Daksha Recorder is a chrome Extension based on javascript. It is used to record live user actions and create a YAML file which can used in [Daksha](https://github.com/mykaarma/daksha). This tool reduces the time consumed in creating the yml file and makes the process hassle free.User can download the yaml in his local and change the default config values to use in [Daksha](https://github.com/mykaarma/daksha).
