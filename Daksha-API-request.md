@@ -1,4 +1,3 @@
-# Daksha Api Request
 You can host the API in your local server or at a central server and then hit an API request. You should hit the API request to the URL- ***http://{IP}:{port}/engine/singletest***. For local the port is 8000  and for a central server the port is 8083.
 The API request body consists of the following fields-
   * **email**-This is the email Id to which the execution status report would be send.
