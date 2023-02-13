@@ -35,7 +35,7 @@ task:
 ```
  * Copy the below curl request and edit email and file fields.Enter your own email adress and the location of the yaml file created in the above step, then run the curl request.
 ```
- curl --location --request POST 'http://127.0.0.1:8000/engine/singletest' \
+ curl --location --request POST 'http://127.0.0.1:8000/daksha/runner' \
     --header 'Content-Type: text/plain' \
     --data-raw '{
        "email": "youremail@gmail.com",
