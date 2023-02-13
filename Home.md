@@ -35,14 +35,21 @@ task:
 ```
  * Copy the below curl request and edit email and file fields.Enter your own email adress and the location of the yaml file created in the above step, then run the curl request.
 ```
- curl --location --request POST 'http://127.0.0.1:8000/daksha/runner' \
+    curl --location --request POST 'http://127.0.0.1:8083/daksha/runner' \
     --header 'Content-Type: text/plain' \
     --data-raw '{
-       "email": "youremail@gmail.com",
-       "fileLocation": "local",
-       "file": "/Users/abcd/Desktop/daksha/examples/test.yml"
-
-                }'
+       "email": "your.email@mykaarma.com",
+       "test": {
+        "source": "local",
+        "type": "folder",
+        "path": "/Users/Documents/daksha/examples",
+        "variables" : {
+           "username" : "ab@mykaarma",
+           "password" : "@NoSoupForYou"
+        }
+      }
+   }
+                ' 
 ```
 
 ## Building and Running
